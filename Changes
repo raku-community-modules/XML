@@ -2,6 +2,9 @@ Revision history for XML
 
 {{$NEXT}}
 
+0.3.7  2026-11-30T19:20:55+13:00
+    - Consolidate character ranges in <namechar> <namestartchar>
+
 0.3.6  2025-02-21T10:57:09+01:00
     - Add ::Document/Element.elems method, Tim Nelson++
 
